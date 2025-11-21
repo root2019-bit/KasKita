@@ -1,0 +1,27 @@
+{
+    "anggota": [
+        "acarya khosyi danendra",
+        "muhammad bagas pambudi",
+        "muhammad bagus pambudi"
+    ],
+    "transaksi": [
+        {
+            "tanggal": "2025-11-20 09:32:00",
+            "nama": "muhammad bagas pambudi",
+            "jenis": "Setoran",
+            "jumlah": 2000.0
+        },
+        {
+            "tanggal": "2025-11-20 09:32:27",
+            "nama": "muhammad bagus pambudi",
+            "jenis": "Setoran",
+            "jumlah": 5000.0
+        },
+        {
+            "tanggal": "2025-11-20 09:32:57",
+            "nama": "Kelas",
+            "jenis": "Pengeluaran - untuk infaq",
+            "jumlah": -2000.0
+        }
+    ]
+}
